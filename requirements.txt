@@ -1,2 +1,3 @@
-zensical~=0.0.55
+mkdocs-bibtex~=4.4
+zensical~=0.1.3
 castep_pygments @ git+https://github.com/oerc0122/castep_pygments.git
